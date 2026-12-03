@@ -1,4 +1,5 @@
 import './App.css';
+
 function App() {
 
   const favoriteColor = "bronze";
@@ -12,7 +13,7 @@ function App() {
 
     <div>
     <img src="lambo3.jpg"/> 
-    
+
       <h1>Hello, React!</h1>
 
       <p>My favorite color is {favoriteColor}.</p>
