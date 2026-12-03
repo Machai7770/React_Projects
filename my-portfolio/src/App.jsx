@@ -2,6 +2,7 @@ import './App.css';
 function App() {
 
   const favoriteColor = "bronze";
+
   const yourName = "Machai Birks";
 
   const currentYear = 2026;
@@ -10,7 +11,8 @@ function App() {
   return (
 
     <div>
-
+    <img src="lambo3.jpg"/> 
+    
       <h1>Hello, React!</h1>
 
       <p>My favorite color is {favoriteColor}.</p>
@@ -25,8 +27,7 @@ function App() {
   <li>a header</li>
   <li>a main section</li>
 </ul>
-    <img src="lambo3.jpg"/>
-    style={{ color: 'bronze' }} 
+    
     </div>
 
 
